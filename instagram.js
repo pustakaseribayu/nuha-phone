@@ -20,17 +20,17 @@ PSB_IG("nuha", {
   user: {
     "handle": "nuha.vibes",
     "name": "Nuha 🏅",
-    "pic": "",
+    "pic": "https://images.pexels.com/photos/8454901/pexels-photo-8454901.jpeg?auto=compress&cs=tinysrgb&w=400",
     "pic_idea": "Gambar kasut sukan / gambar dari belakang / gambar medal / gambar raket",
     "bio": "Atlet | Skuad negeri\nYour future jaguh badminton🏸\nPerlawanan pertama: 5 Disember",
     "followers": 5310,
     "following": 342,
     "highlights": [   // the circles under the bio
       {"title": "Badminton 🏸", "cover": "", "frames": [
-        {"text": "New racket", "img": "", "idea": "Gambar raket"},
-        {"text": "Atul✨", "img": "", "idea": "Gambar main sama-sama dengan Atul"},
-        {"text": "with Bulan", "img": "", "idea": "Gambar main sama-sama dengan Bulan"},
-        {"text": "💪🏃🏻‍♀️", "img": "", "idea": "Gambar lari di court / padang / tasik"},
+        {"text": "New racket", "img": "https://images.pexels.com/photos/5204828/pexels-photo-5204828.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar raket"},
+        {"text": "Atul✨", "img": "https://images.pexels.com/photos/11053297/pexels-photo-11053297.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar main sama-sama dengan Atul"},
+        {"text": "with Bulan", "img": "https://images.pexels.com/photos/35300321/pexels-photo-35300321.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar main sama-sama dengan Bulan"},
+        {"text": "💪🏃🏻‍♀️", "img": "https://images.pexels.com/photos/11748274/pexels-photo-11748274.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar lari di court / padang / tasik"},
       ]},
       {"title": "Kita Gemilang Squad 🌟", "cover": "", "frames": [
         {"text": "Skuad negeri!", "img": "", "idea": "Gambar jersi"},
@@ -39,7 +39,7 @@ PSB_IG("nuha", {
         {"text": "", "img": "", "idea": "Gambar badminton vibe"},
       ]},
       {"title": "Science Com 💻", "cover": "", "frames": [
-        {"text": "", "img": "", "idea": "Gambar coding"},
+        {"text": "", "img": "https://images.pexels.com/photos/226232/pexels-photo-226232.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar coding"},
         {"text": "", "img": "", "idea": "Gambar study"},
         {"text": "", "img": "", "idea": "Gambar assignments / kertas"},
       ]},
@@ -53,14 +53,14 @@ PSB_IG("nuha", {
 
   // ---------- STORIES (the ring around the profile picture) ----------
   stories: [
-    {"text": "Kena belajar swing 100 kali", "img": "", "idea": "Gambar raket", "time": "4h"},
-    {"text": "Tak rasa tangan", "img": "", "idea": "Gambar tangan / gambar terduduk", "time": "2h"},
+    {"text": "Kena belajar swing 100 kali", "img": "https://images.pexels.com/photos/34926918/pexels-photo-34926918.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar raket", "time": "4h"},
+    {"text": "Tak rasa tangan", "img": "https://images.pexels.com/photos/236372/pexels-photo-236372.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar tangan / gambar terduduk", "time": "2h"},
   ],
 
   // ---------- POSTS (newest first) ----------
   posts: [
     {
-      "img": "",   "idea": "Gambar Nuha dengan team / di court / pertandingan",
+      "img": "https://images.pexels.com/photos/31790661/pexels-photo-31790661.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar Nuha dengan team / di court / pertandingan",
       "caption": "SKUAD NEGERI 🔥 12 tahun aku tunggu benda ni. Terima kasih @jebat.f_mutiara sebab percaya dulu masa semua orang tak percaya",
       "time": "6 hours ago",
       "likes": ["atul"], "extra": 168,
@@ -74,7 +74,7 @@ PSB_IG("nuha", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar tasik / gambar lari dengan Atul",
+      "img": "https://images.pexels.com/photos/35855781/pexels-photo-35855781.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar tasik / gambar lari dengan Atul",
       "caption": "Partner lari pagi @lembayung.atul. Dia lari laju daripada aku 🫢 Jangan bagitahu coach",
       "time": "2 days ago",
       "likes": ["bulan"], "extra": 74, "tagged": ["atul"],
@@ -84,7 +84,7 @@ PSB_IG("nuha", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar buku warna merah / buku terbuka dengan tulisan",
+      "img": "https://images.pexels.com/photos/8099695/pexels-photo-8099695.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar buku warna merah / buku terbuka dengan tulisan",
       "caption": "Terima kasih sang permata yang memberi bakti",
       "time": "5 days ago",
       "likes": ["jebat"], "extra": 183,
@@ -94,7 +94,7 @@ PSB_IG("nuha", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar test paper / coding / assignments",
+      "img": "https://images.pexels.com/photos/15616259/pexels-photo-15616259.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar test paper / coding / assignments",
       "caption": "Once aku dah habis exam, habis bulu tangkis aku kerjakan",
       "time": "1 week ago",
       "likes": ["jebat"], "extra": 120,
@@ -104,7 +104,7 @@ PSB_IG("nuha", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar kasut baru",
+      "img": "https://images.pexels.com/photos/16539682/pexels-photo-16539682.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar kasut baru",
       "caption": "New shoes! 👟",
       "time": "2 weeks ago",
       "likes": ["atul"], "extra": 64,
@@ -112,7 +112,7 @@ PSB_IG("nuha", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar tangan berbalut / kecederaan dengan peace sign",
+      "img": "https://images.pexels.com/photos/8371880/pexels-photo-8371880.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar tangan berbalut / kecederaan dengan peace sign",
       "caption": "Sikit je & dah biasa ✌️",
       "time": "3 weeks ago",
       "likes": ["anggun"], "extra": 140,
@@ -127,7 +127,7 @@ PSB_IG("nuha", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar sungai",
+      "img": "https://images.pexels.com/photos/29162702/pexels-photo-29162702.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar sungai",
       "caption": "The sound reminds me of home",
       "time": "1 month ago",
       "likes": ["harun"], "extra": 88,
@@ -137,7 +137,7 @@ PSB_IG("nuha", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar pegang/gigit medal / Strava / fun run",
+      "img": "https://images.pexels.com/photos/16384679/pexels-photo-16384679.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar pegang/gigit medal / Strava / fun run",
       "caption": "First time join fun run dekat universiti. The best thing ever 🏃🏻‍♀️",
       "time": "2 months ago",
       "likes": ["jebat"], "extra": 151,
@@ -148,7 +148,7 @@ PSB_IG("nuha", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar dari belakang sambil stretching",
+      "img": "https://images.pexels.com/photos/8454928/pexels-photo-8454928.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar dari belakang sambil stretching",
       "caption": "A little bit of freedom is nice, don't you think? Hope this degree life bring me happiness",
       "time": "4 months ago",
       "likes": ["anggun"], "extra": 203,
